@@ -121,6 +121,7 @@ And don't forget to **bookmark AWS Security bulletin** for new vulnerabilities n
 32. *[A very good repo for learning IAM based vulnerabilities](https://github.com/BishopFox/iam-vulnerable)
 33. [AWS Penetration Testing: Step by step guide](https://www.hackthebox.com/blog/aws-pentesting-guide)
 34. [AWS Interview question on SSH](https://aws.plainenglish.io/i-have-asked-this-ssh-question-in-every-aws-interview-and-heres-the-catch-ee2013a83e99)
+35. [Top 10 AWS Misconfigurations, with a CLI check for each](https://pavoracloud.com/blog/aws-misconfigurations-gcc) - Over-privileged IAM, long-lived keys, public S3, open security groups, logging gaps, IMDSv1 and more, each with a read-only AWS CLI command to detect it and the fix.
 
 ## Online Courses (Paid/Free)
 1. [AWS Fundamentals: Address Security Risks](https://www.coursera.org/learn/aws-fundamentals-addressing-security-risk) - Coursera
