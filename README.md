@@ -253,3 +253,7 @@ Thanks to the following folks who made contributions to this project.
 **Get your name listed here**
 
 [List of Contributors](https://github.com/jassics/awesome-aws-security/graphs/contributors)
+
+## About the maintainer
+
+Maintained by [Sanjeev Jaiswal](https://sanjeevjaiswal.com), an independent security advisor and [part-time security architect](https://sanjeevjaiswal.com/fractional-security-architect/) for startups. Connect on [LinkedIn](https://www.linkedin.com/in/jassics/).
