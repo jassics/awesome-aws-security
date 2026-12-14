@@ -122,6 +122,8 @@ And don't forget to **bookmark AWS Security bulletin** for new vulnerabilities n
 33. [AWS Penetration Testing: Step by step guide](https://www.hackthebox.com/blog/aws-pentesting-guide)
 34. [AWS Interview question on SSH](https://aws.plainenglish.io/i-have-asked-this-ssh-question-in-every-aws-interview-and-heres-the-catch-ee2013a83e99)
 
+14. [AWS Pentesting: IAM, S3, EC2, IMDS, and Privilege Escalation](https://en.hackita.it/articoli/aws-security/) - Practical guide to authorized AWS assessments, covering IAM enumeration, S3 and EC2 exposure, IMDS, common misconfigurations, and privilege-escalation paths with AWS CLI, Pacu, ScoutSuite, and Prowler.
+
 ## Online Courses (Paid/Free)
 1. [AWS Fundamentals: Address Security Risks](https://www.coursera.org/learn/aws-fundamentals-addressing-security-risk) - Coursera
 2. [Cloud Computing Security](https://www.coursera.org/learn/cloud-computing-security) - Coursera
